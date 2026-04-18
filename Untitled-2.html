@@ -1,0 +1,247 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samriddha Pahari | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-pink-100 via-purple-100 to-blue-100 text-gray-800 font-sans">
+
+  <!-- Hero Section -->
+  <section class="bg-gradient-to-r from-pink-500 via-purple-600 to-indigo-600 text-white py-20 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-10">
+      <div>
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Samriddha Pahari</h1>
+        <p class="text-2xl mb-4 text-pink-100">Information Technology Student & Web Enthusiast</p>
+        <p class="text-lg max-w-2xl mb-6">
+          Passionate about programming, web development, creative designing, and AI concepts.
+        </p>
+        <div class="flex gap-4 flex-wrap">
+          <a href="mailto:samriddha.p@somaiya.edu" class="bg-white text-purple-700 px-6 py-3 rounded-full font-semibold shadow-lg hover:scale-105 transition duration-300">Contact Me</a>
+          <a href="https://linkedin.com/in/samriddha-pahari-709990320" target="_blank" class="border border-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-purple-700 transition duration-300">LinkedIn</a>
+        </div>
+      </div>
+
+      <div class="w-64 h-64 bg-white/20 border-4 border-white rounded-full flex items-center justify-center text-7xl font-bold shadow-2xl backdrop-blur-lg">
+        SP
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+      <h2 class="text-3xl font-bold text-purple-700 mb-4">About Me</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        I am currently pursuing a B.Tech in Information Technology at KJ Somaiya College of Engineering. I enjoy building websites, exploring AI concepts, and creating visually attractive digital designs.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="max-w-6xl mx-auto py-10 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-700 mb-10">Technical Skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+      <div class="bg-pink-500 text-white rounded-2xl shadow-lg overflow-hidden">
+        <button onclick="toggleInfo('pythonInfo')" class="w-full p-6 text-2xl font-semibold text-left hover:bg-pink-600 transition">Python</button>
+        <div id="pythonInfo" class="hidden bg-white text-gray-700 p-6">
+          <p class="font-bold mb-2">Topics Covered:</p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>Basic Syntax</li>
+            <li>Variables and Data Types</li>
+            <li>Loops and Conditions</li>
+            <li>Functions</li>
+            <li>Lists, Tuples, Dictionaries</li>
+            <li>Object-Oriented Programming</li>
+            <li>File Handling</li>
+            <li>Basic Libraries: NumPy, Pandas, Matplotlib</li>
+            <li>Basic Projects and Problem Solving</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-purple-500 text-white rounded-2xl shadow-lg overflow-hidden">
+        <button onclick="toggleInfo('cInfo')" class="w-full p-6 text-2xl font-semibold text-left hover:bg-purple-600 transition">C</button>
+        <div id="cInfo" class="hidden bg-white text-gray-700 p-6">
+          <ul class="list-disc pl-6 space-y-2">
+            <li>Basic Syntax</li>
+            <li>Variables and Operators</li>
+            <li>Loops and Conditional Statements</li>
+            <li>Functions</li>
+            <li>Arrays and Strings</li>
+            <li>Pointers</li>
+            <li>Structures</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-indigo-500 text-white rounded-2xl shadow-lg overflow-hidden">
+        <button onclick="toggleInfo('htmlInfo')" class="w-full p-6 text-2xl font-semibold text-left hover:bg-indigo-600 transition">HTML</button>
+        <div id="htmlInfo" class="hidden bg-white text-gray-700 p-6">
+          <ul class="list-disc pl-6 space-y-2">
+            <li>Page Structure</li>
+            <li>Forms and Inputs</li>
+            <li>Tables and Lists</li>
+            <li>Semantic Tags</li>
+            <li>Media Embedding</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="bg-blue-500 text-white rounded-2xl shadow-lg overflow-hidden">
+        <button onclick="toggleInfo('cssInfo')" class="w-full p-6 text-2xl font-semibold text-left hover:bg-blue-600 transition">CSS</button>
+        <div id="cssInfo" class="hidden bg-white text-gray-700 p-6">
+          <ul class="list-disc pl-6 space-y-2">
+            <li>Colors and Fonts</li>
+            <li>Flexbox and Grid</li>
+            <li>Responsive Design</li>
+            <li>Animations</li>
+            <li>Hover Effects</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="max-w-6xl mx-auto py-16 px-6">
+    <h2 class="text-3xl font-bold text-center text-purple-700 mb-10">Projects</h2>
+
+    <div class="space-y-6">
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <button onclick="toggleInfo('project1')" class="w-full text-left px-6 py-5 bg-pink-500 text-white text-2xl font-bold hover:bg-pink-600 transition duration-300">
+          Garbage Detecting Drone
+        </button>
+        <div id="project1" class="hidden px-6 py-5 text-gray-700 text-lg">
+          This is a concept project that uses AI-based image recognition to detect garbage. It focuses on smart waste management, environmental monitoring, and automation.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <button onclick="toggleInfo('project2')" class="w-full text-left px-6 py-5 bg-purple-500 text-white text-2xl font-bold hover:bg-purple-600 transition duration-300">
+          Static Websites
+        </button>
+        <div id="project2" class="hidden px-6 py-5 text-gray-700 text-lg">
+          Developed responsive websites using HTML and CSS with clean layouts, colorful sections, and modern UI design principles.
+        </div>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+        <button onclick="toggleInfo('project3')" class="w-full text-left px-6 py-5 bg-indigo-500 text-white text-2xl font-bold hover:bg-indigo-600 transition duration-300">
+          Creative Canva Designs
+        </button>
+        <div id="project3" class="hidden px-6 py-5 text-gray-700 text-lg">
+          Designed posters, banners, and digital presentations with creative layouts, attractive colors, and visual communication.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="bg-gradient-to-r from-purple-600 to-pink-500 py-16 px-6 text-white">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center mb-10">Education</h2>
+      <div class="space-y-6">
+        <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-md shadow-lg">
+          <h3 class="text-2xl font-bold">KJ Somaiya College of Engineering</h3>
+          <p>B.Tech in Information Technology (2024 - 2028)</p>
+        </div>
+
+        <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-md shadow-lg">
+          <h3 class="text-2xl font-bold">New Bombay City High School</h3>
+          <p>Higher Secondary Education - CBSE Board</p>
+        </div>
+
+        <div class="bg-white/20 rounded-2xl p-6 backdrop-blur-md shadow-lg">
+          <h3 class="text-2xl font-bold">Apeejay School, Nerul</h3>
+          <p>Secondary Education - CBSE Board</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soft Skills and Interests -->
+  <section class="max-w-6xl mx-auto py-16 px-6 grid md:grid-cols-2 gap-10">
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+      <h2 class="text-3xl font-bold text-pink-600 mb-6">Soft Skills</h2>
+      <ul class="space-y-3 text-lg">
+        <li>Communication</li>
+        <li>Teamwork</li>
+        <li>Adaptability</li>
+        <li>Time Management</li>
+        <li>Creativity</li>
+      </ul>
+    </div>
+
+    <div class="bg-white rounded-3xl shadow-xl p-8">
+      <h2 class="text-3xl font-bold text-indigo-600 mb-6">Interests</h2>
+      <ul class="space-y-3 text-lg">
+        <li>Artificial Intelligence & Machine Learning</li>
+        <li>Web Development</li>
+        <li>Creative Designing</li>
+        <li>Exploring New Technologies</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-8 text-center">
+    <p class="text-lg">© 2026 Samriddha Pahari | Portfolio Website</p>
+    <p class="text-sm text-gray-400 mt-2">Built with HTML, Tailwind CSS, and creativity.</p>
+  </footer>
+
+  <script>
+    function toggleInfo(id) {
+      const section = document.getElementById(id);
+      section.classList.toggle('hidden');
+    }
+  </script>
+</body>
+</html>
+```
+
+<!-- Extra Resume Sections -->
+
+<section class="max-w-6xl mx-auto py-16 px-6">
+  <h2 class="text-3xl font-bold text-center text-purple-700 mb-10">Achievements & Activities</h2>
+  <div class="grid md:grid-cols-2 gap-8">
+    <div class="bg-white rounded-3xl shadow-xl p-8 border-l-8 border-pink-500">
+      <h3 class="text-2xl font-bold text-pink-600 mb-4">Achievements</h3>
+      <ul class="space-y-3 text-lg text-gray-700">
+        <li>Member of PR Team, Illuminati Literary Council</li>
+        <li>Actively participated in academic and extracurricular activities</li>
+        <li>Created digital content for events and presentations</li>
+      </ul>
+    </div>
+
+```
+<div class="bg-white rounded-3xl shadow-xl p-8 border-l-8 border-indigo-500">
+  <h3 class="text-2xl font-bold text-indigo-600 mb-4">Contact Details</h3>
+  <ul class="space-y-3 text-lg text-gray-700">
+    <li>Email: samriddha.p@somaiya.edu</li>
+    <li>Phone: +91 9372009332</li>
+    <li>Location: Navi Mumbai, Maharashtra</li>
+    <li>LinkedIn: linkedin.com/in/samriddha-pahari-709990320</li>
+  </ul>
+</div>
+```
+
+  </div>
+</section>
+
+<!-- Footer -->
+
+<footer class="bg-gray-900 text-white py-8 text-center">
+  <p class="text-lg">© 2026 Samriddha Pahari | Resume Website</p>
+  <p class="text-sm text-gray-400 mt-2">Designed with HTML, Tailwind CSS, and creativity.</p>
+</footer>
+
+</body>
+</html>
+```
+
+Based on resume details from uploaded file. fileciteturn0file0
